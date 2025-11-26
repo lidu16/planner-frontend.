@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  font-family: "Arial", sans-serif;
+  background: #f9f2ff;
+  color: #330066;
+}
+
+input, button {
+  font-family: "Arial", sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: "Verdana", sans-serif;
+}
+
+button:hover {
+  cursor: pointer;
+  opacity: 0.9;
+  transition: 0.3s;
+}
